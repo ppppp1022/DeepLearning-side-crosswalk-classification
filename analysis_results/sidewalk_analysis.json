@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2025-05-28T23:54:27.033692",
+    "location": {
+      "lat": 35.22970485440233,
+      "lng": 126.84446617185677
+    },
+    "has_obstacle": true,
+    "obstacle_count": 1,
+    "image_path": "./sidewalk_images/KakaoTalk_Photo_2025-05-28-17-33-41.jpeg",
+    "safety_status": "danger"
+  },
+  {
+    "timestamp": "2025-05-28T23:55:04.187886",
+    "location": {
+      "lat": 35.22970485440233,
+      "lng": 126.84446617185677
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/KakaoTalk_Photo_2025-05-28-17-33-47.jpeg",
+    "safety_status": "safe"
+  },
+  {
+    "timestamp": "2025-05-29T00:03:42.566562",
+    "location": {
+      "lat": 35.23039875213071,
+      "lng": 126.8441411641535
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/1.jpg",
+    "safety_status": "safe"
+  },
+  {
+    "timestamp": "2025-05-29T00:06:30.666586",
+    "location": {
+      "lat": 35.22998288857711,
+      "lng": 126.84452009786958
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/2.jpg",
+    "safety_status": "safe"
+  },
+  {
+    "timestamp": "2025-05-29T00:08:00.888087",
+    "location": {
+      "lat": 35.22946026374966,
+      "lng": 126.84455732151976
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/2.jpg",
+    "safety_status": "safe"
+  },
+  {
+    "timestamp": "2025-05-29T00:08:49.267660",
+    "location": {
+      "lat": 35.22946026374966,
+      "lng": 126.84455732151976
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/3.jpg",
+    "safety_status": "safe"
+  },
+  {
+    "timestamp": "2025-05-29T00:10:49.582778",
+    "location": {
+      "lat": 35.22946026374966,
+      "lng": 126.84455732151976
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/4.jpg",
+    "safety_status": "safe"
+  },
+  {
+    "timestamp": "2025-05-29T00:14:15.019548",
+    "location": {
+      "lat": 35.22946026374966,
+      "lng": 126.84455732151976
+    },
+    "has_obstacle": true,
+    "obstacle_count": 6,
+    "image_path": "./sidewalk_images/5.jpg",
+    "safety_status": "danger"
+  },
+  {
+    "timestamp": "2025-05-29T00:17:09.661968",
+    "location": {
+      "lat": 35.229623383701224,
+      "lng": 126.84465469900158
+    },
+    "has_obstacle": true,
+    "obstacle_count": 6,
+    "image_path": "./sidewalk_images/13.jpg",
+    "safety_status": "danger"
+  },
+  {
+    "timestamp": "2025-05-29T00:19:34.825059",
+    "location": {
+      "lat": 35.229623383701224,
+      "lng": 126.84465469900158
+    },
+    "has_obstacle": false,
+    "obstacle_count": 0,
+    "image_path": "./sidewalk_images/14.jpg",
+    "safety_status": "safe"
+  }
+]
